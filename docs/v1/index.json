@@ -1,12 +1,15 @@
 {
  "attempted": {
   "ale": "2026-11-30T13:15:53Z",
+  "alingsas": "2026-12-02T23:33:07Z",
+  "amal": "2026-12-03T01:28:01Z",
   "angelholm": "2026-11-28T11:47:34Z",
   "astorp": "2026-11-26T10:03:33Z",
   "bastad": "2026-11-26T10:16:33Z",
   "bengtsfors": "2026-11-29T10:19:19Z",
   "bjuv": "2026-11-25T11:50:56Z",
   "bollebygd": "2026-11-30T14:18:17Z",
+  "boras": "2026-12-03T00:03:44Z",
   "borgholm": "2026-11-25T09:41:54Z",
   "borlange": "2026-11-25T13:24:54Z",
   "bromolla": "2026-11-26T09:32:40Z",
@@ -37,10 +40,12 @@
   "laholm": "2026-11-29T09:06:16Z",
   "landskrona": "2026-11-26T11:37:19Z",
   "lerum": "2026-11-30T13:30:53Z",
+  "lidkoping": "2026-12-03T02:05:26Z",
   "lilla-edet": "2026-11-28T11:33:53Z",
   "lomma": "2026-11-25T12:33:28Z",
   "lund": "2026-11-26T10:36:29Z",
   "lysekil": "2026-11-29T13:05:58Z",
+  "mariestad": "2026-12-03T01:41:33Z",
   "mark": "2026-11-29T10:30:11Z",
   "mellerud": "2026-11-30T14:23:55Z",
   "molndal": "2026-11-29T12:04:27Z",
@@ -59,6 +64,8 @@
   "sala": "2026-11-24T10:46:31Z",
   "simrishamn": "2026-11-28T11:09:54Z",
   "sjobo": "2026-11-26T09:17:43Z",
+  "skara": "2026-12-03T02:39:44Z",
+  "skovde": "2026-12-03T02:54:51Z",
   "skurup": "2026-11-25T13:54:16Z",
   "sollentuna": "2026-11-23T15:32:26Z",
   "solna": "2026-11-23T14:33:27Z",
@@ -76,8 +83,11 @@
   "toreboda": "2026-11-29T11:55:36Z",
   "tranemo": "2026-11-29T10:12:04Z",
   "trelleborg": "2026-11-28T09:22:53Z",
+  "trollhattan": "2026-12-02T22:33:31Z",
   "uddevalla": "2026-11-29T13:22:35Z",
+  "ulricehamn": "2026-12-03T01:02:28Z",
   "upplands-vasby": "2026-11-29T11:29:53Z",
+  "vallentuna": "2026-12-02T23:16:46Z",
   "vanersborg": "2026-11-30T14:44:22Z",
   "vara": "2026-11-29T11:07:33Z",
   "varberg": "2026-11-30T10:05:49Z",
@@ -87,7 +97,7 @@
   "vimmerby": "2026-11-24T11:59:28Z",
   "ystad": "2026-11-29T08:28:39Z"
  },
- "generatedAt": "2026-11-30T15:13:36Z",
+ "generatedAt": "2026-12-03T03:58:26Z",
  "municipalities": {
   "ale": {
    "bounds": {
@@ -120,6 +130,39 @@
    "id": "ale",
    "kommunkod": "1440",
    "name": "Ale",
+   "source": "rdt"
+  },
+  "alingsas": {
+   "bounds": {
+    "maxLatitude": 58.1286,
+    "maxLongitude": 12.5724,
+    "minLatitude": 57.8397,
+    "minLongitude": 12.4384
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.9349,
+    "longitude": 12.5317
+   },
+   "count": 237,
+   "fetchedAt": "2026-12-02T23:33:07Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 7563,
+     "sha256": "425e10c9e6d0d12fbcf3e436251855d283d6ecb46b2d4173b1908ff8785bb577"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 477,
+     "sha256": "b01aed13d75a77d3014f6a859d4da24b3a6cecfb729bab0dce10631ec713169d"
+    },
+    "snapshot-meta.json": {
+     "bytes": 84,
+     "sha256": "cf0be6e3c093e0f863f7ffcb5435019b76296c012e2b2c3698024b03a991763b"
+    }
+   },
+   "id": "alingsas",
+   "kommunkod": "1489",
+   "name": "Alingsås",
    "source": "rdt"
   },
   "angelholm": {
@@ -285,6 +328,39 @@
    "id": "bollebygd",
    "kommunkod": "1443",
    "name": "Bollebygd",
+   "source": "rdt"
+  },
+  "boras": {
+   "bounds": {
+    "maxLatitude": 57.8347,
+    "maxLongitude": 13.0287,
+    "minLatitude": 57.6966,
+    "minLongitude": 12.9052
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.72414,
+    "longitude": 12.95574
+   },
+   "count": 51,
+   "fetchedAt": "2026-12-03T00:03:44Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 2748,
+     "sha256": "bb2f5e09a402f9c6d0ec5f61c0668edafcf9f76c0ac45ec61451caa37cbcb316"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "795bc7a74cd77edacc3c5d7855c08ede16641201a13b16d5007c380c3f37e86e"
+    }
+   },
+   "id": "boras",
+   "kommunkod": "1490",
+   "name": "Borås",
    "source": "rdt"
   },
   "borgholm": {
@@ -1211,6 +1287,39 @@
    "name": "Lerum",
    "source": "rdt"
   },
+  "lidkoping": {
+   "bounds": {
+    "maxLatitude": 58.5228,
+    "maxLongitude": 13.2793,
+    "minLatitude": 58.4431,
+    "minLongitude": 13.1079
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.50036,
+    "longitude": 13.15749
+   },
+   "count": 247,
+   "fetchedAt": "2026-12-03T02:05:26Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 10994,
+     "sha256": "ffdbf503a61fc83674be98351c307afb01c4c8ae2e1c26f95edaa4113cc8e6cb"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 6763,
+     "sha256": "a49afb16de4855cf575a4363a502f83cb56fa4e240ac992b8532968751db6a73"
+    },
+    "snapshot-meta.json": {
+     "bytes": 85,
+     "sha256": "027cf33ec2cc9f469825cc0aa2bea51719c094ea0e9b84971c72a4b32e6332a2"
+    }
+   },
+   "id": "lidkoping",
+   "kommunkod": "1494",
+   "name": "Lidköping",
+   "source": "rdt"
+  },
   "lilla-edet": {
    "bounds": {
     "maxLatitude": 58.1486,
@@ -1356,7 +1465,7 @@
     "longitude": 12.99517
    },
    "count": 3425,
-   "fetchedAt": "2026-11-30T09:38:13Z",
+   "fetchedAt": "2026-12-02T22:33:02Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 97292,
@@ -1368,13 +1477,46 @@
     },
     "snapshot-meta.json": {
      "bytes": 87,
-     "sha256": "b0ff383917a34858ee62b5c82613570947c2ecacd7827f71d802ba5cc833c390"
+     "sha256": "eb6c09e4ec2037cac397f242555f2da1d6316a0e207f2e44f62de537427675fd"
     }
    },
    "id": "malmo",
    "kommunkod": "1280",
    "name": "Malmö",
    "source": "malmo"
+  },
+  "mariestad": {
+   "bounds": {
+    "maxLatitude": 58.8456,
+    "maxLongitude": 14.0015,
+    "minLatitude": 58.6849,
+    "minLongitude": 13.7775
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.70926,
+    "longitude": 13.82531
+   },
+   "count": 108,
+   "fetchedAt": "2026-12-03T01:41:33Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 5791,
+     "sha256": "7d2ded200506d25380a57ac0ae99711440cdd1e0b490517649fe7daddd5be1a8"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 2513,
+     "sha256": "16fdbfdb118b1d6920845a694c3d5296ff5e9a8da026f74e73e77a848e3401c6"
+    },
+    "snapshot-meta.json": {
+     "bytes": 85,
+     "sha256": "a5eb212844b8f5cce09a92901512309d4426e90c93fb2e823e1cb19a5b3d5f85"
+    }
+   },
+   "id": "mariestad",
+   "kommunkod": "1493",
+   "name": "Mariestad",
+   "source": "rdt"
   },
   "mark": {
    "bounds": {
@@ -1869,6 +2011,39 @@
    "id": "sjobo",
    "kommunkod": "1265",
    "name": "Sjöbo",
+   "source": "rdt"
+  },
+  "skovde": {
+   "bounds": {
+    "maxLatitude": 58.5862,
+    "maxLongitude": 14.0275,
+    "minLatitude": 58.3275,
+    "minLongitude": 13.8044
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.38925,
+    "longitude": 13.85637
+   },
+   "count": 827,
+   "fetchedAt": "2026-12-03T02:54:51Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 33761,
+     "sha256": "9e521f63d584ed564c72f0c0cd64ebc95410518a8f758f61990e05626165fb10"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 42079,
+     "sha256": "8bb39d0123c217ab857712a1e0d502e4ce5c125b19792a78899424464e19600b"
+    },
+    "snapshot-meta.json": {
+     "bytes": 86,
+     "sha256": "0f75631e98f1554e00c65d130c98072cfb9191757d8a54c84b94761e507bb765"
+    }
+   },
+   "id": "skovde",
+   "kommunkod": "1496",
+   "name": "Skövde",
    "source": "rdt"
   },
   "skurup": {
@@ -2366,6 +2541,39 @@
    "name": "Trelleborg",
    "source": "rdt"
   },
+  "trollhattan": {
+   "bounds": {
+    "maxLatitude": 58.3004,
+    "maxLongitude": 12.3529,
+    "minLatitude": 58.2445,
+    "minLongitude": 12.2407
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.2791,
+    "longitude": 12.29383
+   },
+   "count": 132,
+   "fetchedAt": "2026-12-02T22:33:31Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 7178,
+     "sha256": "8de787bfacf3c84d92046dfc41279bf104e15715e2424478b62a04294010f060"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 660,
+     "sha256": "bc682f5039e90a21d60337475b41e1d18a67a0707d93442ecc019c65883d5b7d"
+    },
+    "snapshot-meta.json": {
+     "bytes": 83,
+     "sha256": "bfd4603df8fbffd737135ff233ff9cd646172669325f3c75cca408fe35749bff"
+    }
+   },
+   "id": "trollhattan",
+   "kommunkod": "1488",
+   "name": "Trollhättan",
+   "source": "rdt"
+  },
   "uddevalla": {
    "bounds": {
     "maxLatitude": 58.3851,
@@ -2399,6 +2607,39 @@
    "name": "Uddevalla",
    "source": "rdt"
   },
+  "ulricehamn": {
+   "bounds": {
+    "maxLatitude": 57.8205,
+    "maxLongitude": 13.4709,
+    "minLatitude": 57.773,
+    "minLongitude": 13.3873
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.79393,
+    "longitude": 13.41697
+   },
+   "count": 64,
+   "fetchedAt": "2026-12-03T01:02:28Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 4072,
+     "sha256": "05a568fc8f6a4ce85fc1f9f6c350e8e9f5cc88a37e2e87ca59cea5f3e5c04768"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "b6b4906e48099c69eb47d6a77a07e9979f880c57d2174e3ce8b05268bea21b7a"
+    }
+   },
+   "id": "ulricehamn",
+   "kommunkod": "1491",
+   "name": "Ulricehamn",
+   "source": "rdt"
+  },
   "upplands-vasby": {
    "bounds": {
     "maxLatitude": 59.5471,
@@ -2430,6 +2671,39 @@
    "id": "upplands-vasby",
    "kommunkod": "0114",
    "name": "Upplands Väsby",
+   "source": "rdt"
+  },
+  "vallentuna": {
+   "bounds": {
+    "maxLatitude": 59.667,
+    "maxLongitude": 18.2932,
+    "minLatitude": 59.4971,
+    "minLongitude": 18.0456
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.5309,
+    "longitude": 18.08947
+   },
+   "count": 50,
+   "fetchedAt": "2026-12-02T23:16:46Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 3081,
+     "sha256": "b5ddf765762337e6b1c153f104cf64947ccb705a390910bae03b2ff38dbfe524"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 933,
+     "sha256": "a15b577d7afa0499de820927a7e76ba63e4921322bf449d7c7bfb2f5e2892f05"
+    },
+    "snapshot-meta.json": {
+     "bytes": 83,
+     "sha256": "c967c3981f6e7f2d7de5db13951b70dda0cd55d423c49131f8d89a237ed5c271"
+    }
+   },
+   "id": "vallentuna",
+   "kommunkod": "0115",
+   "name": "Vallentuna",
    "source": "rdt"
   },
   "vanersborg": {
