@@ -17,6 +17,7 @@
   "bromolla": "2026-11-26T09:32:40Z",
   "burlov": "2026-11-25T10:23:29Z",
   "dals-ed": "2026-11-30T11:57:40Z",
+  "degerfors": "2026-12-05T09:14:34Z",
   "eda": "2026-12-04T03:28:22Z",
   "eslov": "2026-11-28T08:46:00Z",
   "falkenberg": "2026-11-30T09:38:36Z",
@@ -28,6 +29,7 @@
   "gotland": "2026-11-24T12:20:00Z",
   "grums": "2026-12-04T04:21:51Z",
   "hagfors": "2026-12-04T06:52:08Z",
+  "hallefors": "2026-12-05T09:38:59Z",
   "halmstad": "2026-11-28T13:33:16Z",
   "hammaro": "2026-12-04T03:54:39Z",
   "harryda": "2026-11-30T11:23:19Z",
@@ -39,6 +41,7 @@
   "hoor": "2026-11-25T14:31:54Z",
   "horby": "2026-11-25T14:13:55Z",
   "hylte": "2026-11-28T13:22:48Z",
+  "jarfalla": "2026-12-05T09:51:00Z",
   "karlsborg": "2026-11-29T09:58:54Z",
   "karlshamn": "2026-11-24T14:47:16Z",
   "karlskrona": "2026-11-24T13:19:42Z",
@@ -48,6 +51,7 @@
   "klippan": "2026-11-26T09:51:38Z",
   "kristianstad": "2026-11-28T10:02:44Z",
   "kristinehamn": "2026-12-04T06:20:47Z",
+  "kumla": "2026-12-05T13:58:55Z",
   "kungalv": "2026-11-29T12:48:18Z",
   "kungsbacka": "2026-11-30T10:42:55Z",
   "laholm": "2026-11-29T09:06:16Z",
@@ -55,6 +59,7 @@
   "lerum": "2026-11-30T13:30:53Z",
   "lidkoping": "2026-12-03T02:05:26Z",
   "lilla-edet": "2026-11-28T11:33:53Z",
+  "ljusnarsberg": "2026-12-05T10:48:27Z",
   "lomma": "2026-11-25T12:33:28Z",
   "lund": "2026-11-26T10:36:29Z",
   "lysekil": "2026-11-29T13:05:58Z",
@@ -66,6 +71,7 @@
   "munkfors": "2026-12-04T04:05:50Z",
   "ockero": "2026-11-30T12:03:35Z",
   "olofstrom": "2026-11-24T13:07:19Z",
+  "orebro": "2026-12-05T10:58:41Z",
   "orkelljunga": "2026-11-25T11:38:09Z",
   "orust": "2026-11-30T12:19:47Z",
   "osby": "2026-11-30T14:06:03Z",
@@ -117,7 +123,7 @@
   "vimmerby": "2026-11-24T11:59:28Z",
   "ystad": "2026-11-29T08:28:39Z"
  },
- "generatedAt": "2026-12-04T07:23:08Z",
+ "generatedAt": "2026-12-05T14:19:04Z",
  "municipalities": {
   "ale": {
    "bounds": {
@@ -581,6 +587,39 @@
    "name": "Burlöv",
    "source": "rdt"
   },
+  "degerfors": {
+   "bounds": {
+    "maxLatitude": 59.2489,
+    "maxLongitude": 14.4557,
+    "minLatitude": 59.2271,
+    "minLongitude": 14.4106
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.23767,
+    "longitude": 14.43316
+   },
+   "count": 4,
+   "fetchedAt": "2026-12-05T09:14:34Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 553,
+     "sha256": "db71c98107b388cb211436846b0b164dacedda236b93dcd6ca7eda27c8897ee9"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 81,
+     "sha256": "fb27644681f65b0ad537ad5e89a57ebaf5ca0c0d5d9002176df668c485caeacf"
+    }
+   },
+   "id": "degerfors",
+   "kommunkod": "1862",
+   "name": "Degerfors",
+   "source": "rdt"
+  },
   "eda": {
    "bounds": {
     "maxLatitude": 59.8946,
@@ -944,6 +983,39 @@
    "name": "Hagfors",
    "source": "rdt"
   },
+  "hallefors": {
+   "bounds": {
+    "maxLatitude": 59.7967,
+    "maxLongitude": 14.5427,
+    "minLatitude": 59.7741,
+    "minLongitude": 14.5003
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.78561,
+    "longitude": 14.52129
+   },
+   "count": 5,
+   "fetchedAt": "2026-12-05T09:38:59Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 517,
+     "sha256": "06c5daef45f659589a64474f1bdfd3627b21a33e6ee086b56c3091dd47747d49"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 81,
+     "sha256": "e0a7c01b6b296a415410282a3fa3cd34538ea7abbece62b3d6eaf3edf26a234a"
+    }
+   },
+   "id": "hallefors",
+   "kommunkod": "1863",
+   "name": "Hällefors",
+   "source": "rdt"
+  },
   "halmstad": {
    "bounds": {
     "maxLatitude": 56.8134,
@@ -1241,6 +1313,39 @@
    "name": "Hylte",
    "source": "rdt"
   },
+  "jarfalla": {
+   "bounds": {
+    "maxLatitude": 59.4939,
+    "maxLongitude": 17.892,
+    "minLatitude": 59.3872,
+    "minLongitude": 17.772
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.43206,
+    "longitude": 17.83849
+   },
+   "count": 101,
+   "fetchedAt": "2026-12-05T09:51:00Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 6774,
+     "sha256": "62e70366bc314fab516340bcd3d2dd58e900ced2d3ae48ef3aaa5b16cb23a3bc"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 2807,
+     "sha256": "4838fbffe143cec9b61dfdae216147ff219776285608f1cf9ebe5338fc54c5a1"
+    },
+    "snapshot-meta.json": {
+     "bytes": 84,
+     "sha256": "f345b5fe311ce99e61a3467f34656bf20cf80ab47fd2a81fa2b6e5a7bc4bcb0d"
+    }
+   },
+   "id": "jarfalla",
+   "kommunkod": "0123",
+   "name": "Järfälla",
+   "source": "rdt"
+  },
   "karlshamn": {
    "bounds": {
     "maxLatitude": 56.2756,
@@ -1505,6 +1610,39 @@
    "name": "Kristinehamn",
    "source": "rdt"
   },
+  "kumla": {
+   "bounds": {
+    "maxLatitude": 59.1553,
+    "maxLongitude": 15.1691,
+    "minLatitude": 59.1129,
+    "minLongitude": 15.0612
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.13323,
+    "longitude": 15.11789
+   },
+   "count": 65,
+   "fetchedAt": "2026-12-05T13:58:55Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 3360,
+     "sha256": "c866437d83130ab11b1ceb82325780da989e4578e8e91f2b5e65420a364ae7ab"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 288,
+     "sha256": "b08620b768abb4947fbd6391a2663fa32c93a7f2babf1a0820a12ecb3e8c146a"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "f12a572aaf0731c2c3e11fd4dc93de6c13625013f0383911eb66b167fa79b975"
+    }
+   },
+   "id": "kumla",
+   "kommunkod": "1881",
+   "name": "Kumla",
+   "source": "rdt"
+  },
   "kungalv": {
    "bounds": {
     "maxLatitude": 57.9047,
@@ -1736,6 +1874,39 @@
    "name": "Lilla Edet",
    "source": "rdt"
   },
+  "ljusnarsberg": {
+   "bounds": {
+    "maxLatitude": 59.886,
+    "maxLongitude": 15.0162,
+    "minLatitude": 59.8647,
+    "minLongitude": 14.9702
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.87528,
+    "longitude": 14.99344
+   },
+   "count": 9,
+   "fetchedAt": "2026-12-05T10:48:27Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 835,
+     "sha256": "e60d50fd096eb7e3e975c0a83bcd4c5d3d6b3524f736ee4f710dd608ef842843"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 81,
+     "sha256": "b6cfc0fb7dfb47a600237f30837c71a6351c1ab25d29d9253f5a9039a9a4b5f6"
+    }
+   },
+   "id": "ljusnarsberg",
+   "kommunkod": "1864",
+   "name": "Ljusnarsberg",
+   "source": "rdt"
+  },
   "lomma": {
    "bounds": {
     "maxLatitude": 55.7337,
@@ -1848,7 +2019,7 @@
     "longitude": 12.99517
    },
    "count": 3425,
-   "fetchedAt": "2026-12-04T01:52:37Z",
+   "fetchedAt": "2026-12-05T08:53:41Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 97292,
@@ -1860,7 +2031,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 87,
-     "sha256": "87c7c10fc67f30f7a1c9dd036899d007ae8371adde24435f765920d2faa0740c"
+     "sha256": "31ce8b7efa479fdc3e3e236213087742e8ac78e71791d2487d7efadccf178ac0"
     }
    },
    "id": "malmo",
@@ -2031,6 +2202,39 @@
    "id": "olofstrom",
    "kommunkod": "1060",
    "name": "Olofström",
+   "source": "rdt"
+  },
+  "orebro": {
+   "bounds": {
+    "maxLatitude": 59.3515,
+    "maxLongitude": 15.5457,
+    "minLatitude": 59.1492,
+    "minLongitude": 15.1294
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.27322,
+    "longitude": 15.21206
+   },
+   "count": 781,
+   "fetchedAt": "2026-12-05T10:58:41Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 43047,
+     "sha256": "269397ac990189d33fb0e621034937ace650227fe32db8566252b99d72234549"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 2434,
+     "sha256": "2ee060db50c22429d19cb3ffac340b465a57fd29e1a7c9d6a9a429bc2c8409d3"
+    },
+    "snapshot-meta.json": {
+     "bytes": 84,
+     "sha256": "3e29dd67f856251fa25da427977e9917350f7a86aaa789ab7f4f5be7257976c0"
+    }
+   },
+   "id": "orebro",
+   "kommunkod": "1880",
+   "name": "Örebro",
    "source": "rdt"
   },
   "orkelljunga": {
