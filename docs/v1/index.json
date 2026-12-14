@@ -33,6 +33,7 @@
   "bromolla": "2026-11-26T09:32:40Z",
   "burlov": "2026-11-25T10:23:29Z",
   "dals-ed": "2026-11-30T11:57:40Z",
+  "danderyd": "2026-12-14T16:12:35Z",
   "degerfors": "2026-12-05T09:14:34Z",
   "dorotea": "2026-12-13T14:34:27Z",
   "eda": "2026-12-04T03:28:22Z",
@@ -108,6 +109,7 @@
   "ljusnarsberg": "2026-12-05T10:48:27Z",
   "lomma": "2026-11-25T12:33:28Z",
   "ludvika": "2026-12-08T14:30:48Z",
+  "lulea": "2026-12-14T15:26:07Z",
   "lund": "2026-11-26T10:36:29Z",
   "lycksele": "2026-12-13T15:46:52Z",
   "lysekil": "2026-11-29T13:05:58Z",
@@ -120,11 +122,14 @@
   "mora": "2026-12-08T13:02:02Z",
   "munkedal": "2026-11-30T12:44:02Z",
   "munkfors": "2026-12-04T04:05:50Z",
+  "nacka": "2026-12-14T17:24:17Z",
   "nora": "2026-12-06T09:44:01Z",
   "norberg": "2026-12-06T10:53:44Z",
   "nordanstig": "2026-12-08T15:00:30Z",
   "nordmaling": "2026-12-10T19:52:04Z",
+  "norrtalje": "2026-12-14T20:30:03Z",
   "norsjo": "2026-12-10T20:22:16Z",
+  "nykvarn": "2026-12-14T16:06:10Z",
   "ockelbo": "2026-12-08T14:42:04Z",
   "ockero": "2026-11-30T12:03:35Z",
   "olofstrom": "2026-11-24T13:07:19Z",
@@ -162,6 +167,7 @@
   "skurup": "2026-11-25T13:54:16Z",
   "smedjebacken": "2026-12-08T12:56:05Z",
   "soderhamn": "2026-12-08T16:28:14Z",
+  "sodertalje": "2026-12-14T16:35:18Z",
   "solleftea": "2026-12-10T17:08:53Z",
   "sollentuna": "2026-11-23T15:32:26Z",
   "solna": "2026-11-23T14:33:27Z",
@@ -173,6 +179,7 @@
   "storuman": "2026-12-13T14:22:46Z",
   "stromstad": "2026-11-30T14:32:11Z",
   "stromsund": "2026-12-10T18:49:46Z",
+  "sundbyberg": "2026-12-14T18:52:31Z",
   "sundsvall": "2026-12-10T15:46:52Z",
   "sunne": "2026-12-04T04:59:46Z",
   "surahammar": "2026-12-06T10:16:03Z",
@@ -207,13 +214,14 @@
   "varmdo": "2026-12-04T04:39:24Z",
   "vasteras": "2026-12-06T11:04:21Z",
   "vastervik": "2026-11-24T11:26:59Z",
+  "vaxholm": "2026-12-14T20:20:48Z",
   "vellinge": "2026-11-25T10:46:10Z",
   "vilhelmina": "2026-12-13T14:45:42Z",
   "vimmerby": "2026-11-24T11:59:28Z",
   "vindeln": "2026-12-10T20:06:47Z",
   "ystad": "2026-11-29T08:28:39Z"
  },
- "generatedAt": "2026-12-13T19:49:57Z",
+ "generatedAt": "2026-12-14T21:04:03Z",
  "municipalities": {
   "ale": {
    "bounds": {
@@ -3350,6 +3358,39 @@
    "name": "Ludvika",
    "source": "rdt"
   },
+  "lulea": {
+   "bounds": {
+    "maxLatitude": 65.6329,
+    "maxLongitude": 22.204,
+    "minLatitude": 65.5694,
+    "minLongitude": 22.0973
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 65.58804,
+    "longitude": 22.14855
+   },
+   "count": 137,
+   "fetchedAt": "2026-12-14T15:26:07Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 7361,
+     "sha256": "bfecb3b238b2d33fa9a788bac5254cea82146cb0dcf008ac4bf78e8673e51621"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 83,
+     "sha256": "16bc946afb76e2fb641b692458d8c61e60a3fb69eaacae544bad2e4ee42c1bf7"
+    }
+   },
+   "id": "lulea",
+   "kommunkod": "2580",
+   "name": "Luleå",
+   "source": "rdt"
+  },
   "lund": {
    "bounds": {
     "maxLatitude": 55.7404,
@@ -3491,23 +3532,23 @@
    },
    "builder": 2,
    "center": {
-    "latitude": 55.5944,
-    "longitude": 12.99504
+    "latitude": 55.59434,
+    "longitude": 12.99497
    },
-   "count": 3403,
-   "fetchedAt": "2026-12-13T14:16:36Z",
+   "count": 3428,
+   "fetchedAt": "2026-12-14T15:25:36Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 96322,
-     "sha256": "dc00ebeb0f6ac50bb7677203e234782062eb08c8bc99f5e529c9da3413a084cc"
+     "bytes": 96789,
+     "sha256": "e966ff359cbf0e0a33ac39d8722bd4f80ed3c9d5f4e4929885e7adc3f1f90ffe"
     },
     "servicedagar.json.deflate": {
-     "bytes": 57298,
-     "sha256": "bf8aa1f4fd5c260c61c3cab5f1fb991ab6f9be6adc9e8d5415c9195f412ed076"
+     "bytes": 57779,
+     "sha256": "b320e9003174c7fa5cbc63f3bc3070a5b223bc8ee3568e413b3e4803d4ec0d1f"
     },
     "snapshot-meta.json": {
      "bytes": 87,
-     "sha256": "8d0acb69098f539e5b5bee2896be2306ac752701500688e06c9ae4b026d43b43"
+     "sha256": "6d7a2cdf7f41b70413547247196d08ae2a42fda00cc5c008b3f8687754b3df51"
     }
    },
    "id": "malmo",
@@ -3680,6 +3721,39 @@
    "name": "Mora",
    "source": "rdt"
   },
+  "nacka": {
+   "bounds": {
+    "maxLatitude": 59.3622,
+    "maxLongitude": 18.3723,
+    "minLatitude": 59.2374,
+    "minLongitude": 18.0975
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.30367,
+    "longitude": 18.18964
+   },
+   "count": 315,
+   "fetchedAt": "2026-12-14T17:24:17Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 15646,
+     "sha256": "2bf3908e3283c6451550b361839fbf29cacd9a38fb6097243ad173aa3fba0e73"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 5935,
+     "sha256": "399fc0921bf58d9e7e2f48a69f99a9118e3eb436a5ad373698d4a2397a817170"
+    },
+    "snapshot-meta.json": {
+     "bytes": 85,
+     "sha256": "dd5bbb4f5000fcbd5b05f7eb88871499fd8288009cca66c23b4d82b6c1f22712"
+    }
+   },
+   "id": "nacka",
+   "kommunkod": "0182",
+   "name": "Nacka",
+   "source": "rdt"
+  },
   "nora": {
    "bounds": {
     "maxLatitude": 59.5312,
@@ -3810,6 +3884,72 @@
    "id": "nordmaling",
    "kommunkod": "2401",
    "name": "Nordmaling",
+   "source": "rdt"
+  },
+  "norrtalje": {
+   "bounds": {
+    "maxLatitude": 60.1117,
+    "maxLongitude": 18.826,
+    "minLatitude": 59.6936,
+    "minLongitude": 18.4697
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.96678,
+    "longitude": 18.70857
+   },
+   "count": 14,
+   "fetchedAt": "2026-12-14T20:30:03Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1418,
+     "sha256": "fc76a03a3ff029868ceb94a28f27b6739ab8013730ebf8a4379d7b8324511363"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 515,
+     "sha256": "095166e8bc43aa60ea4f9c0adb27a2df5219820d2ba2dcd6460d26ab697e20ff"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "87796fce183600b3197d9e49041284b49b152fb42220b37d48cea75603dc05e2"
+    }
+   },
+   "id": "norrtalje",
+   "kommunkod": "0188",
+   "name": "Norrtälje",
+   "source": "rdt"
+  },
+  "nykvarn": {
+   "bounds": {
+    "maxLatitude": 59.2323,
+    "maxLongitude": 17.4923,
+    "minLatitude": 59.1665,
+    "minLongitude": 17.2278
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.21017,
+    "longitude": 17.3432
+   },
+   "count": 14,
+   "fetchedAt": "2026-12-14T16:06:10Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1082,
+     "sha256": "fcc1dd96bd8f1e9589ca0565b1aabf7a1c7a40be850d15d7288f8ad92e6bb0dd"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "fe31e1725d12200484677af38e7dd82cd2ee1d126ae48eb1a7fb787e0c1d13bf"
+    }
+   },
+   "id": "nykvarn",
+   "kommunkod": "0140",
+   "name": "Nykvarn",
    "source": "rdt"
   },
   "ockelbo": {
@@ -4802,6 +4942,39 @@
    "name": "Söderhamn",
    "source": "rdt"
   },
+  "sodertalje": {
+   "bounds": {
+    "maxLatitude": 59.223,
+    "maxLongitude": 17.6742,
+    "minLatitude": 58.9631,
+    "minLongitude": 17.4038
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.13764,
+    "longitude": 17.60178
+   },
+   "count": 45,
+   "fetchedAt": "2026-12-14T16:35:18Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 3031,
+     "sha256": "45a5bbb9aa13d2d7c40d3c56d682d829482a29af3e92cc8b010862d269ff07fd"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 298,
+     "sha256": "69fa022d6500e4044917986acb33e06f5328ef865dea3650b061b175bbeac665"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "c4ebd11d72bfdf3e5fbab31670afa208db8e72cbb1211b1a3771510e3ae6e9e6"
+    }
+   },
+   "id": "sodertalje",
+   "kommunkod": "0181",
+   "name": "Södertälje",
+   "source": "rdt"
+  },
   "solleftea": {
    "bounds": {
     "maxLatitude": 63.5502,
@@ -5096,6 +5269,39 @@
    "id": "stromstad",
    "kommunkod": "1486",
    "name": "Strömstad",
+   "source": "rdt"
+  },
+  "sundbyberg": {
+   "bounds": {
+    "maxLatitude": 59.3967,
+    "maxLongitude": 18.0012,
+    "minLatitude": 59.3465,
+    "minLongitude": 17.9251
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.36482,
+    "longitude": 17.96904
+   },
+   "count": 422,
+   "fetchedAt": "2026-12-14T18:52:31Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 18682,
+     "sha256": "3a044244adc50a6142292739012d60d16368c95474e0b5db31e953aae185ee6d"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 9408,
+     "sha256": "e55c94dd74881af4da05c687dffa96ad12e08a060a049b05be3f58fe005e0d60"
+    },
+    "snapshot-meta.json": {
+     "bytes": 85,
+     "sha256": "e50ada62e002d95c56cceeb8e8b7f255334c4d25ef04ee882e2ec9a17feb0f5d"
+    }
+   },
+   "id": "sundbyberg",
+   "kommunkod": "0183",
+   "name": "Sundbyberg",
    "source": "rdt"
   },
   "sundsvall": {
@@ -6086,6 +6292,39 @@
    "id": "vastervik",
    "kommunkod": "0883",
    "name": "Västervik",
+   "source": "rdt"
+  },
+  "vaxholm": {
+   "bounds": {
+    "maxLatitude": 59.4387,
+    "maxLongitude": 18.3752,
+    "minLatitude": 59.3911,
+    "minLongitude": 18.3148
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 59.4039,
+    "longitude": 18.34902
+   },
+   "count": 31,
+   "fetchedAt": "2026-12-14T20:20:48Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 2039,
+     "sha256": "21d169da40cef1bedbd3a701247b763aee57070028df1d9c9e190a3a9510d754"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "6068e4aa585552f519fa174e744587c49819641c28a8e71713c32d6d1f59534b"
+    }
+   },
+   "id": "vaxholm",
+   "kommunkod": "0187",
+   "name": "Vaxholm",
    "source": "rdt"
   },
   "vellinge": {
