@@ -6,6 +6,7 @@
   "alvkarleby": "2026-12-16T13:33:29Z",
   "alvsbyn": "2026-12-13T18:01:19Z",
   "amal": "2026-12-03T01:28:01Z",
+  "aneby": "2026-12-20T06:35:10Z",
   "ange": "2026-12-10T15:11:38Z",
   "angelholm": "2026-11-28T11:47:34Z",
   "arboga": "2026-12-06T13:36:21Z",
@@ -41,9 +42,11 @@
   "dorotea": "2026-12-13T14:34:27Z",
   "eda": "2026-12-04T03:28:22Z",
   "ekero": "2026-12-06T10:23:36Z",
+  "eksjo": "2026-12-20T10:49:26Z",
   "enkoping": "2026-12-16T15:06:41Z",
   "eskilstuna": "2026-12-16T16:47:24Z",
   "eslov": "2026-11-28T08:46:00Z",
+  "essunga": "2026-12-20T10:02:44Z",
   "fagersta": "2026-12-06T12:48:15Z",
   "falkenberg": "2026-11-30T09:38:36Z",
   "falkoping": "2026-12-04T02:42:01Z",
@@ -56,9 +59,12 @@
   "gagnef": "2026-12-08T11:51:28Z",
   "gallivare": "2026-12-13T17:45:34Z",
   "gavle": "2026-12-08T15:14:43Z",
+  "gislaved": "2026-12-20T06:57:20Z",
   "gnesta": "2026-12-16T15:46:47Z",
+  "gnosjo": "2026-12-20T06:42:54Z",
   "gotene": "2026-11-29T11:21:19Z",
   "gotland": "2026-11-24T12:20:00Z",
+  "grastorp": "2026-12-20T06:12:26Z",
   "grums": "2026-12-04T04:21:51Z",
   "gullspang": "2026-12-13T19:21:47Z",
   "habo": "2026-12-16T13:25:19Z",
@@ -87,6 +93,7 @@
   "hylte": "2026-11-28T13:22:48Z",
   "jarfalla": "2026-12-05T09:51:00Z",
   "jokkmokk": "2026-12-13T16:55:22Z",
+  "jonkoping": "2026-12-20T07:25:24Z",
   "kalix": "2026-12-13T17:11:55Z",
   "karlsborg": "2026-11-29T09:58:54Z",
   "karlshamn": "2026-11-24T14:47:16Z",
@@ -132,12 +139,15 @@
   "mariestad": "2026-12-03T01:41:33Z",
   "mark": "2026-11-29T10:30:11Z",
   "mellerud": "2026-11-30T14:23:55Z",
+  "mjolby": "2026-12-20T06:20:37Z",
   "molndal": "2026-11-29T12:04:27Z",
   "mora": "2026-12-08T13:02:02Z",
   "motala": "2026-12-19T11:12:53Z",
+  "mullsjo": "2026-12-20T06:51:06Z",
   "munkedal": "2026-11-30T12:44:02Z",
   "munkfors": "2026-12-04T04:05:50Z",
   "nacka": "2026-12-14T17:24:17Z",
+  "nassjo": "2026-12-20T09:08:53Z",
   "nora": "2026-12-06T09:44:01Z",
   "norberg": "2026-12-06T10:53:44Z",
   "nordanstig": "2026-12-08T15:00:30Z",
@@ -150,6 +160,7 @@
   "nynashamn": "2026-12-16T13:13:47Z",
   "ockelbo": "2026-12-08T14:42:04Z",
   "ockero": "2026-11-30T12:03:35Z",
+  "odeshog": "2026-12-20T05:58:52Z",
   "olofstrom": "2026-11-24T13:07:19Z",
   "orebro": "2026-12-05T10:58:41Z",
   "orkelljunga": "2026-11-25T11:38:09Z",
@@ -179,6 +190,7 @@
   "salem": "2026-12-08T16:49:53Z",
   "sandviken": "2026-12-08T16:18:57Z",
   "sater": "2026-12-08T13:42:42Z",
+  "savsjo": "2026-12-20T10:13:48Z",
   "sigtuna": "2026-12-16T12:47:20Z",
   "simrishamn": "2026-11-28T11:09:54Z",
   "sjobo": "2026-11-26T09:17:43Z",
@@ -221,6 +233,7 @@
   "tomelilla": "2026-11-25T14:58:22Z",
   "toreboda": "2026-11-29T11:55:36Z",
   "torsby": "2026-12-04T03:37:02Z",
+  "tranas": "2026-12-20T11:06:29Z",
   "tranemo": "2026-11-29T10:12:04Z",
   "trelleborg": "2026-11-28T09:22:53Z",
   "trollhattan": "2026-12-02T22:33:31Z",
@@ -232,6 +245,8 @@
   "upplands-bro": "2026-12-13T16:23:37Z",
   "upplands-vasby": "2026-11-29T11:29:53Z",
   "uppsala": "2026-12-16T13:53:32Z",
+  "vadstena": "2026-12-20T06:04:40Z",
+  "vaggeryd": "2026-12-20T07:16:40Z",
   "valdemarsvik": "2026-12-19T07:49:29Z",
   "vallentuna": "2026-12-02T23:16:46Z",
   "vanersborg": "2026-11-30T14:44:22Z",
@@ -241,10 +256,12 @@
   "varberg": "2026-11-30T10:05:49Z",
   "vargarda": "2026-11-30T13:55:46Z",
   "varmdo": "2026-12-04T04:39:24Z",
+  "varnamo": "2026-12-20T09:37:00Z",
   "vasteras": "2026-12-06T11:04:21Z",
   "vastervik": "2026-11-24T11:26:59Z",
   "vaxholm": "2026-12-14T20:20:48Z",
   "vellinge": "2026-11-25T10:46:10Z",
+  "vetlanda": "2026-12-20T10:27:15Z",
   "vilhelmina": "2026-12-13T14:45:42Z",
   "vimmerby": "2026-11-24T11:59:28Z",
   "vindeln": "2026-12-10T20:06:47Z",
@@ -252,7 +269,7 @@
   "ydre": "2026-12-19T06:49:22Z",
   "ystad": "2026-11-29T08:28:39Z"
  },
- "generatedAt": "2026-12-19T11:49:30Z",
+ "generatedAt": "2026-12-20T11:21:33Z",
  "municipalities": {
   "ale": {
    "bounds": {
@@ -384,6 +401,39 @@
    "id": "alvsbyn",
    "kommunkod": "2560",
    "name": "Älvsbyn",
+   "source": "rdt"
+  },
+  "aneby": {
+   "bounds": {
+    "maxLatitude": 57.8497,
+    "maxLongitude": 14.8411,
+    "minLatitude": 57.8216,
+    "minLongitude": 14.792
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.83582,
+    "longitude": 14.81529
+   },
+   "count": 36,
+   "fetchedAt": "2026-12-20T06:35:10Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1562,
+     "sha256": "98f7a3d10e46d17cdfa6a491082adba267bd2871a6405dd7c08b105e006b6de4"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 899,
+     "sha256": "f016f479dbd86f80ceefd5b789243c7a5eebf1b29bbfca44ad88dd6c2295b271"
+    },
+    "snapshot-meta.json": {
+     "bytes": 83,
+     "sha256": "037512a15b67aff1109f8ee9073ed4f8fd07d7d1156656ea4ea71e1ac04e7a71"
+    }
+   },
+   "id": "aneby",
+   "kommunkod": "0604",
+   "name": "Aneby",
    "source": "rdt"
   },
   "ange": {
@@ -1277,6 +1327,39 @@
    "name": "Ekerö",
    "source": "rdt"
   },
+  "eksjo": {
+   "bounds": {
+    "maxLatitude": 57.6829,
+    "maxLongitude": 15.5923,
+    "minLatitude": 57.6061,
+    "minLongitude": 14.9435
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.66585,
+    "longitude": 14.9838
+   },
+   "count": 79,
+   "fetchedAt": "2026-12-20T10:49:26Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 3925,
+     "sha256": "4dc458df9c168b013f06dbc42c83d84672229af88b456f493b41babb29a26d5f"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 272,
+     "sha256": "9a5d01e012426fd79e0da47a671fc02e1e0fdd1c95c6fe1f2535a47a085cb0ee"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "f71f5e891dcf9b504e243b175165a1281073cc9637048e3c1ea705945c993d5a"
+    }
+   },
+   "id": "eksjo",
+   "kommunkod": "0686",
+   "name": "Eksjö",
+   "source": "rdt"
+  },
   "enkoping": {
    "bounds": {
     "maxLatitude": 59.6547,
@@ -1374,6 +1457,39 @@
    "id": "eslov",
    "kommunkod": "1285",
    "name": "Eslöv",
+   "source": "rdt"
+  },
+  "essunga": {
+   "bounds": {
+    "maxLatitude": 58.1996,
+    "maxLongitude": 12.7431,
+    "minLatitude": 58.177,
+    "minLongitude": 12.6913
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.18851,
+    "longitude": 12.71957
+   },
+   "count": 75,
+   "fetchedAt": "2026-12-20T10:02:44Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 2580,
+     "sha256": "5161c864b9dc65ba900b0e43757211fa67608d2936ecc754c873ee40cb56d994"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "465ffdafae80111eb1d6ac4dc3e0c8815e969f1df057e7ccaf51ee1b57ecab88"
+    }
+   },
+   "id": "essunga",
+   "kommunkod": "1445",
+   "name": "Essunga",
    "source": "rdt"
   },
   "fagersta": {
@@ -1772,6 +1888,39 @@
    "name": "Gävle",
    "source": "rdt"
   },
+  "gislaved": {
+   "bounds": {
+    "maxLatitude": 57.3151,
+    "maxLongitude": 13.6579,
+    "minLatitude": 57.1518,
+    "minLongitude": 13.2648
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.2547,
+    "longitude": 13.53168
+   },
+   "count": 58,
+   "fetchedAt": "2026-12-20T06:57:20Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 2589,
+     "sha256": "0cdd7d356da11d0aeceebeb793ec02a46552f80421ce1d094dff758c98c1022b"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "f14907eba803e497ee97d86fbd8ee538f37a37af9aac545f11c8c16585ae0ad7"
+    }
+   },
+   "id": "gislaved",
+   "kommunkod": "0662",
+   "name": "Gislaved",
+   "source": "rdt"
+  },
   "gnesta": {
    "bounds": {
     "maxLatitude": 59.0892,
@@ -1803,6 +1952,39 @@
    "id": "gnesta",
    "kommunkod": "0461",
    "name": "Gnesta",
+   "source": "rdt"
+  },
+  "gnosjo": {
+   "bounds": {
+    "maxLatitude": 57.3684,
+    "maxLongitude": 13.7555,
+    "minLatitude": 57.3467,
+    "minLongitude": 13.7123
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.35763,
+    "longitude": 13.7337
+   },
+   "count": 6,
+   "fetchedAt": "2026-12-20T06:42:54Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 680,
+     "sha256": "84b4351ebb2e24f3daab3ab6ff177433aeefcbc46f3ae5e06fd90310df8ca8d2"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 81,
+     "sha256": "4c42920dfad12bfd89cc4e6af5dc78044cf2e7be0ff94dc057bb023908c9a62f"
+    }
+   },
+   "id": "gnosjo",
+   "kommunkod": "0617",
+   "name": "Gnosjö",
    "source": "rdt"
   },
   "gotene": {
@@ -1869,6 +2051,39 @@
    "id": "gotland",
    "kommunkod": "0980",
    "name": "Gotland",
+   "source": "rdt"
+  },
+  "grastorp": {
+   "bounds": {
+    "maxLatitude": 58.3459,
+    "maxLongitude": 12.7036,
+    "minLatitude": 58.324,
+    "minLongitude": 12.6604
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.3349,
+    "longitude": 12.68184
+   },
+   "count": 2,
+   "fetchedAt": "2026-12-20T06:12:26Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 425,
+     "sha256": "75773570b030bc5ac50f831da9a0786c2421815ff5c313ecca114698e3d8a329"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 81,
+     "sha256": "7873367e0ae766c55e99d9cf1b2e13b642e9798f4ad08e5e0f7e1fcf8d9ee480"
+    }
+   },
+   "id": "grastorp",
+   "kommunkod": "1444",
+   "name": "Grästorp",
    "source": "rdt"
   },
   "grums": {
@@ -2694,6 +2909,39 @@
    "id": "jokkmokk",
    "kommunkod": "2510",
    "name": "Jokkmokk",
+   "source": "rdt"
+  },
+  "jonkoping": {
+   "bounds": {
+    "maxLatitude": 58.0386,
+    "maxLongitude": 14.4928,
+    "minLatitude": 57.6431,
+    "minLongitude": 14.0474
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.78386,
+    "longitude": 14.17946
+   },
+   "count": 614,
+   "fetchedAt": "2026-12-20T07:25:24Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 28117,
+     "sha256": "207e09972672f068278053992c3be260ef3d5059439927352c28eedde2417ee5"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 211,
+     "sha256": "f8ffbd949ac43560f156213fb7066490d42d13071beb762dcfd29189acc5a6ea"
+    },
+    "snapshot-meta.json": {
+     "bytes": 83,
+     "sha256": "63516a71578b81f79599933f1b7dee790a6ec53e2e9815d6ba9a01bc14ff793a"
+    }
+   },
+   "id": "jonkoping",
+   "kommunkod": "0680",
+   "name": "Jönköping",
    "source": "rdt"
   },
   "kalix": {
@@ -3963,7 +4211,7 @@
     "longitude": 12.99497
    },
    "count": 3428,
-   "fetchedAt": "2026-12-19T06:00:13Z",
+   "fetchedAt": "2026-12-20T05:58:27Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 96770,
@@ -3975,7 +4223,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 87,
-     "sha256": "6261ad55f3bb0337470e5f9430a077de96ad3c09137e28f4ab3ee3b112b761df"
+     "sha256": "84cc325e1d35680eaae6c21dd1dd08b18b9e01503f69407371672eab8ab7c594"
     }
    },
    "id": "malmo",
@@ -4082,6 +4330,39 @@
    "name": "Mark",
    "source": "rdt"
   },
+  "mjolby": {
+   "bounds": {
+    "maxLatitude": 58.4058,
+    "maxLongitude": 15.1594,
+    "minLatitude": 58.303,
+    "minLongitude": 14.9024
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.33473,
+    "longitude": 15.11053
+   },
+   "count": 26,
+   "fetchedAt": "2026-12-20T06:20:37Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1716,
+     "sha256": "4bb54bf21c54b4b6ecaa4084cb0b077e48a79291a97bb2d4f6b18d22cd84702c"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "7bda8bd0f4a892ff82ff75ec5637bd02b117e8696cdf7812b66c563183de22ad"
+    }
+   },
+   "id": "mjolby",
+   "kommunkod": "0586",
+   "name": "Mjölby",
+   "source": "rdt"
+  },
   "molndal": {
    "bounds": {
     "maxLatitude": 57.6871,
@@ -4181,6 +4462,39 @@
    "name": "Motala",
    "source": "rdt"
   },
+  "mullsjo": {
+   "bounds": {
+    "maxLatitude": 57.928,
+    "maxLongitude": 13.9024,
+    "minLatitude": 57.9047,
+    "minLongitude": 13.8586
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.91651,
+    "longitude": 13.88081
+   },
+   "count": 4,
+   "fetchedAt": "2026-12-20T06:51:06Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 549,
+     "sha256": "041489d1b1c80a1bcfb6efe2ce528232c509d00dc227aa6588fe4a5b25f5f788"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 81,
+     "sha256": "a92374f59c4cd7cb4803fc95825288f2783e1600e8fd76cd51eeef41fc9ff559"
+    }
+   },
+   "id": "mullsjo",
+   "kommunkod": "0642",
+   "name": "Mullsjö",
+   "source": "rdt"
+  },
   "nacka": {
    "bounds": {
     "maxLatitude": 59.3622,
@@ -4212,6 +4526,39 @@
    "id": "nacka",
    "kommunkod": "0182",
    "name": "Nacka",
+   "source": "rdt"
+  },
+  "nassjo": {
+   "bounds": {
+    "maxLatitude": 57.7099,
+    "maxLongitude": 14.7532,
+    "minLatitude": 57.4953,
+    "minLongitude": 14.4366
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.65177,
+    "longitude": 14.69943
+   },
+   "count": 3287,
+   "fetchedAt": "2026-12-20T09:08:53Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 128493,
+     "sha256": "2ca13bbf4146a81add1cafbe109178a9ba9380ce67e83f5398d1d84eeb7d5ebc"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 235343,
+     "sha256": "79b4dd3039b23b5f8eaa5f203add8ebf05c073fab3e42bf474f6124ae113bb9a"
+    },
+    "snapshot-meta.json": {
+     "bytes": 88,
+     "sha256": "e06c54e2824d48ae0fbc81baed61f90d3a0dd9aec513b269a9c656382a8897c1"
+    }
+   },
+   "id": "nassjo",
+   "kommunkod": "0682",
+   "name": "Nässjö",
    "source": "rdt"
   },
   "nora": {
@@ -4575,6 +4922,39 @@
    "id": "ockero",
    "kommunkod": "1407",
    "name": "Öckerö",
+   "source": "rdt"
+  },
+  "odeshog": {
+   "bounds": {
+    "maxLatitude": 58.2431,
+    "maxLongitude": 14.695,
+    "minLatitude": 58.2204,
+    "minLongitude": 14.6349
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.23196,
+    "longitude": 14.66865
+   },
+   "count": 4,
+   "fetchedAt": "2026-12-20T05:58:52Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 548,
+     "sha256": "73dedadc7fd68a931f2cfd321c5b361d85efba5c648aa42f22d8cabc0e90cf86"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 81,
+     "sha256": "e93d31c4fd6f0716fe7bf8b1a2361e18e672a3489d9d7233ae26ff9b90f10413"
+    }
+   },
+   "id": "odeshog",
+   "kommunkod": "0509",
+   "name": "Ödeshög",
    "source": "rdt"
   },
   "olofstrom": {
@@ -5367,6 +5747,39 @@
    "id": "sater",
    "kommunkod": "2082",
    "name": "Säter",
+   "source": "rdt"
+  },
+  "savsjo": {
+   "bounds": {
+    "maxLatitude": 57.4133,
+    "maxLongitude": 14.6869,
+    "minLatitude": 57.3558,
+    "minLongitude": 14.4277
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.3935,
+    "longitude": 14.61119
+   },
+   "count": 23,
+   "fetchedAt": "2026-12-20T10:13:48Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1171,
+     "sha256": "51dd8f99346a7d6eb33f055f6c92aaec744c709c0001c5120f64145a2cb6d77a"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "b51f2aefd8e54a01642035488c31979a264ab34dcd857fdbbe47ec24e7abc5cf"
+    }
+   },
+   "id": "savsjo",
+   "kommunkod": "0684",
+   "name": "Sävsjö",
    "source": "rdt"
   },
   "sigtuna": {
@@ -6556,6 +6969,39 @@
    "name": "Torsby",
    "source": "rdt"
   },
+  "tranas": {
+   "bounds": {
+    "maxLatitude": 58.0615,
+    "maxLongitude": 15.0143,
+    "minLatitude": 58.0181,
+    "minLongitude": 14.9442
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.03504,
+    "longitude": 14.97608
+   },
+   "count": 78,
+   "fetchedAt": "2026-12-20T11:06:29Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 2909,
+     "sha256": "ac53e1f8113ff422c422ae6badb3cfb0ac6a77dcf519c330554240e2e8a62ed9"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 3963,
+     "sha256": "4fc6054545864b436942bea62b8f1c7bf3dc41cc879882f11bee1b436906e22d"
+    },
+    "snapshot-meta.json": {
+     "bytes": 84,
+     "sha256": "f795783dbf00b6a690605b37264e27258054512abba63e2b6cd24f00e9cb85ba"
+    }
+   },
+   "id": "tranas",
+   "kommunkod": "0687",
+   "name": "Tranås",
+   "source": "rdt"
+  },
   "tranemo": {
    "bounds": {
     "maxLatitude": 57.4961,
@@ -6919,6 +7365,72 @@
    "name": "Uppsala",
    "source": "rdt"
   },
+  "vadstena": {
+   "bounds": {
+    "maxLatitude": 58.4639,
+    "maxLongitude": 14.9324,
+    "minLatitude": 58.4319,
+    "minLongitude": 14.861
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 58.44769,
+    "longitude": 14.89487
+   },
+   "count": 37,
+   "fetchedAt": "2026-12-20T06:04:40Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 2165,
+     "sha256": "2957806c5651b9c4c29fed40a1032ebab1ba9b6e684a39c3407b2689af5a20f6"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "3095b4b848468f051bcce0c1a8948789a75fef0d77f535eeeba46e78d1799587"
+    }
+   },
+   "id": "vadstena",
+   "kommunkod": "0584",
+   "name": "Vadstena",
+   "source": "rdt"
+  },
+  "vaggeryd": {
+   "bounds": {
+    "maxLatitude": 57.5227,
+    "maxLongitude": 14.2987,
+    "minLatitude": 57.4166,
+    "minLongitude": 14.0717
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.46972,
+    "longitude": 14.13605
+   },
+   "count": 28,
+   "fetchedAt": "2026-12-20T07:16:40Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1446,
+     "sha256": "38826e164e0ec19ff8d8f473da5083d2f516603885eefe73c39f954a2fa7cf5e"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "5f9c93067d7322d9832aad820c3c592a7553563251522b8dc98173e70302b8e2"
+    }
+   },
+   "id": "vaggeryd",
+   "kommunkod": "0665",
+   "name": "Vaggeryd",
+   "source": "rdt"
+  },
   "valdemarsvik": {
    "bounds": {
     "maxLatitude": 58.2819,
@@ -7150,6 +7662,39 @@
    "name": "Värmdö",
    "source": "rdt"
   },
+  "varnamo": {
+   "bounds": {
+    "maxLatitude": 57.1962,
+    "maxLongitude": 14.3282,
+    "minLatitude": 56.9766,
+    "minLongitude": 14.0115
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.15034,
+    "longitude": 14.08424
+   },
+   "count": 17,
+   "fetchedAt": "2026-12-20T09:37:00Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1249,
+     "sha256": "0eea059914848b4cb0153f2461e6fe0fa7d27dcd66118e5ff11bfd64278712a4"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "e78622771035477329a1722353e2361f7217a281039c642edcfccf2260a6945a"
+    }
+   },
+   "id": "varnamo",
+   "kommunkod": "0683",
+   "name": "Värnamo",
+   "source": "rdt"
+  },
   "vasteras": {
    "bounds": {
     "maxLatitude": 59.7293,
@@ -7280,6 +7825,39 @@
    "id": "vellinge",
    "kommunkod": "1233",
    "name": "Vellinge",
+   "source": "rdt"
+  },
+  "vetlanda": {
+   "bounds": {
+    "maxLatitude": 57.4407,
+    "maxLongitude": 15.1109,
+    "minLatitude": 57.3733,
+    "minLongitude": 14.9357
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 57.42191,
+    "longitude": 15.06601
+   },
+   "count": 19,
+   "fetchedAt": "2026-12-20T10:27:15Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1216,
+     "sha256": "417e67e9ded42d3d40d773b4707ef2f30ca68d46b28b89caa7eda11669bbeb68"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "33d296b1e4ff23a954281fb982d6804e7034d6029d82d4b2dc5bc4b56628a45e"
+    }
+   },
+   "id": "vetlanda",
+   "kommunkod": "0685",
+   "name": "Vetlanda",
    "source": "rdt"
   },
   "vilhelmina": {
