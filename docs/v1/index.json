@@ -31,7 +31,7 @@
   "bollebygd": "2026-11-30T14:18:17Z",
   "bollnas": "2026-12-08T16:39:54Z",
   "boras": "2026-12-03T00:03:44Z",
-  "borgholm": "2026-11-25T09:41:54Z",
+  "borgholm": "2026-12-24T12:11:02Z",
   "borlange": "2026-11-25T13:24:54Z",
   "botkyrka": "2026-12-08T14:04:29Z",
   "boxholm": "2026-12-19T07:17:33Z",
@@ -66,7 +66,7 @@
   "gnesta": "2026-12-16T15:46:47Z",
   "gnosjo": "2026-12-20T06:42:54Z",
   "gotene": "2026-11-29T11:21:19Z",
-  "gotland": "2026-11-24T12:20:00Z",
+  "gotland": "2026-12-24T09:51:30Z",
   "grastorp": "2026-12-20T06:12:26Z",
   "grums": "2026-12-04T04:21:51Z",
   "gullspang": "2026-12-13T19:21:47Z",
@@ -102,9 +102,9 @@
   "kalix": "2026-12-13T17:11:55Z",
   "kalmar": "2026-12-22T10:30:27Z",
   "karlsborg": "2026-11-29T09:58:54Z",
-  "karlshamn": "2026-11-24T14:47:16Z",
+  "karlshamn": "2026-12-24T11:16:16Z",
   "karlskoga": "2026-12-06T09:18:29Z",
-  "karlskrona": "2026-11-24T13:19:42Z",
+  "karlskrona": "2026-12-24T10:37:21Z",
   "karlstad": "2026-12-04T05:10:55Z",
   "katrineholm": "2026-12-16T16:32:56Z",
   "kavlinge": "2026-11-25T12:06:31Z",
@@ -174,14 +174,14 @@
   "ockelbo": "2026-12-08T14:42:04Z",
   "ockero": "2026-11-30T12:03:35Z",
   "odeshog": "2026-12-20T05:58:52Z",
-  "olofstrom": "2026-11-24T13:07:19Z",
+  "olofstrom": "2026-12-24T10:29:06Z",
   "orebro": "2026-12-05T10:58:41Z",
   "orkelljunga": "2026-11-25T11:38:09Z",
   "ornskoldsvik": "2026-12-10T17:22:32Z",
   "orsa": "2026-12-08T12:46:23Z",
   "orust": "2026-11-30T12:19:47Z",
   "osby": "2026-11-30T14:06:03Z",
-  "oskarshamn": "2026-11-24T11:08:53Z",
+  "oskarshamn": "2026-12-24T09:05:42Z",
   "osteraker": "2026-12-04T02:21:01Z",
   "ostersund": "2026-12-10T19:15:37Z",
   "osthammar": "2026-12-16T15:21:43Z",
@@ -194,12 +194,12 @@
   "partille": "2026-11-30T11:39:00Z",
   "perstorp": "2026-11-26T09:44:23Z",
   "pitea": "2026-12-13T18:26:23Z",
-  "ragunda": "2026-11-24T15:30:12Z",
+  "ragunda": "2026-12-24T11:44:21Z",
   "rattvik": "2026-12-08T12:38:45Z",
   "robertsfors": "2026-12-10T20:13:51Z",
-  "ronneby": "2026-11-25T10:00:29Z",
+  "ronneby": "2026-12-24T12:20:54Z",
   "saffle": "2026-12-16T12:37:52Z",
-  "sala": "2026-11-24T10:46:31Z",
+  "sala": "2026-12-24T08:51:09Z",
   "salem": "2026-12-08T16:49:53Z",
   "sandviken": "2026-12-08T16:18:57Z",
   "sater": "2026-12-08T13:42:42Z",
@@ -217,12 +217,12 @@
   "soderkoping": "2026-12-19T10:52:32Z",
   "sodertalje": "2026-12-14T16:35:18Z",
   "solleftea": "2026-12-10T17:08:53Z",
-  "sollentuna": "2026-11-23T15:32:26Z",
+  "sollentuna": "2026-12-24T08:18:23Z",
   "solna": "2026-12-22T11:37:39Z",
-  "solvesborg": "2026-11-24T15:15:48Z",
+  "solvesborg": "2026-12-24T11:34:35Z",
   "sorsele": "2026-12-13T14:28:54Z",
   "sotenas": "2026-11-30T12:31:11Z",
-  "staffanstorp": "2026-11-24T15:52:55Z",
+  "staffanstorp": "2026-12-24T11:59:47Z",
   "stenungsund": "2026-12-19T06:53:44Z",
   "storfors": "2026-12-04T03:48:18Z",
   "storuman": "2026-12-13T14:22:46Z",
@@ -242,6 +242,7 @@
   "tidaholm": "2026-12-04T02:04:48Z",
   "tierp": "2026-12-16T13:44:58Z",
   "timra": "2026-12-10T15:18:59Z",
+  "tingsryd": "2026-12-24T07:12:43Z",
   "tjorn": "2026-11-30T12:11:18Z",
   "tomelilla": "2026-11-25T14:58:22Z",
   "toreboda": "2026-11-29T11:55:36Z",
@@ -273,18 +274,19 @@
   "varmdo": "2026-12-04T04:39:24Z",
   "varnamo": "2026-12-20T09:37:00Z",
   "vasteras": "2026-12-06T11:04:21Z",
-  "vastervik": "2026-11-24T11:26:59Z",
+  "vastervik": "2026-12-24T09:18:03Z",
   "vaxholm": "2026-12-14T20:20:48Z",
+  "vaxjo": "2026-12-24T07:19:20Z",
   "vellinge": "2026-11-25T10:46:10Z",
   "vetlanda": "2026-12-20T10:27:15Z",
   "vilhelmina": "2026-12-13T14:45:42Z",
-  "vimmerby": "2026-11-24T11:59:28Z",
+  "vimmerby": "2026-12-24T09:37:26Z",
   "vindeln": "2026-12-10T20:06:47Z",
   "vingaker": "2026-12-16T15:43:00Z",
   "ydre": "2026-12-19T06:49:22Z",
   "ystad": "2026-11-29T08:28:39Z"
  },
- "generatedAt": "2026-12-22T13:07:11Z",
+ "generatedAt": "2026-12-24T12:34:37Z",
  "municipalities": {
   "ale": {
    "bounds": {
@@ -1091,7 +1093,7 @@
     "longitude": 16.6603
    },
    "count": 43,
-   "fetchedAt": "2026-11-25T09:41:54Z",
+   "fetchedAt": "2026-12-24T12:11:02Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 1751,
@@ -1103,7 +1105,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 83,
-     "sha256": "5615be8646c7dc6387588ff0efa64b9092ace237f47e6b5cb3d203ffe6323602"
+     "sha256": "484fba8ac57824ca940baf2a84245b43bcad7a75b9457b63153aa3553bf36859"
     }
    },
    "id": "borgholm",
@@ -2114,7 +2116,7 @@
     "longitude": 18.34768
    },
    "count": 69,
-   "fetchedAt": "2026-11-24T12:20:00Z",
+   "fetchedAt": "2026-12-24T09:51:30Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 4170,
@@ -2126,7 +2128,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "a1957a57dc488569c2b9d993a252bc9af3051af3d2eba2ab7e74124fc56a8615"
+     "sha256": "71bc3f29bd9c3b6b0b775b54183ec1a4a9c08c2832e17ee7c9a210b25b82cc9b"
     }
    },
    "id": "gotland",
@@ -3170,7 +3172,7 @@
     "longitude": 14.83687
    },
    "count": 60,
-   "fetchedAt": "2026-11-24T14:47:16Z",
+   "fetchedAt": "2026-12-24T11:16:16Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 3289,
@@ -3182,7 +3184,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 83,
-     "sha256": "e66aadc205b8c5cabf4cf4ed3926058e499912bc0bb06528ac3dd7729043a6bb"
+     "sha256": "d415f576f8d49e65937cf38a70f7827597dd656785e0901165fdf14a38a88f14"
     }
    },
    "id": "karlshamn",
@@ -3227,20 +3229,20 @@
    "bounds": {
     "maxLatitude": 56.238,
     "maxLongitude": 15.6815,
-    "minLatitude": 56.1474,
+    "minLatitude": 56.1473,
     "minLongitude": 15.5423
    },
    "builder": 2,
    "center": {
-    "latitude": 56.16665,
-    "longitude": 15.59074
+    "latitude": 56.16659,
+    "longitude": 15.59068
    },
-   "count": 446,
-   "fetchedAt": "2026-11-24T13:19:42Z",
+   "count": 452,
+   "fetchedAt": "2026-12-24T10:37:21Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 19571,
-     "sha256": "b4ac07dd5c2fe903e2ea6221936291caff7288e5bd19e98b4f2a1418c53c0e8e"
+     "bytes": 19810,
+     "sha256": "613215690b005eb4333f3f1629e517f60cfcfea4cd275f12a0144087e9eee026"
     },
     "servicedagar.json.deflate": {
      "bytes": 960,
@@ -3248,7 +3250,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 84,
-     "sha256": "401b08d55e4a6172aef50ad3e7280987796bab9e340e5c30dc7005ca477ee5d8"
+     "sha256": "ef134136b3f18f3ec2f3ece07114cd35508c9e9a65641aab5cf6a6b6bbada06e"
     }
    },
    "id": "karlskrona",
@@ -4490,7 +4492,7 @@
     "longitude": 12.99515
    },
    "count": 3404,
-   "fetchedAt": "2026-12-22T07:25:43Z",
+   "fetchedAt": "2026-12-24T07:12:20Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 96613,
@@ -4502,7 +4504,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 87,
-     "sha256": "a1c53352d8385d17a0cadc52eabb02a0ce0783b69235e13b9303785b58dff392"
+     "sha256": "4bd3882764d908697dac2d4c4c79facc8ee18bf138e1ba7673ef842af77c2e14"
     }
    },
    "id": "malmo",
@@ -5381,7 +5383,7 @@
     "longitude": 14.52799
    },
    "count": 5,
-   "fetchedAt": "2026-11-24T13:07:19Z",
+   "fetchedAt": "2026-12-24T10:29:06Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 565,
@@ -5393,7 +5395,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 81,
-     "sha256": "a86d12180dee1e5e03b26f69f1daaf57dc901bd6bef11e9747bcab96e1190630"
+     "sha256": "812126ea10468efc814e6fce9e3cc8ac8c40fd14c3cc767284f005f008bf1add"
     }
    },
    "id": "olofstrom",
@@ -5612,7 +5614,7 @@
     "longitude": 16.45679
    },
    "count": 57,
-   "fetchedAt": "2026-11-24T11:08:53Z",
+   "fetchedAt": "2026-12-24T09:05:42Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 3381,
@@ -5624,7 +5626,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "af3720c9bb97110bc05d032e86274e6a75d6fdd9888fcd962b0ad7dea85d6570"
+     "sha256": "75ed0aa2b96c073ca87314c45f42d34a79edea17aee1cfde8393a0660831d55c"
     }
    },
    "id": "oskarshamn",
@@ -5975,7 +5977,7 @@
     "longitude": 15.27081
    },
    "count": 69,
-   "fetchedAt": "2026-11-25T10:00:29Z",
+   "fetchedAt": "2026-12-24T12:20:54Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 3516,
@@ -5987,7 +5989,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "7b74bf2d8070c49df2489c33034dbefffa6afedcfb849c93b63544d28914d858"
+     "sha256": "62b3d68e5d04e06943ad01a30c932b0fd051229cca23e5b6df97c6be433c47a0"
     }
    },
    "id": "ronneby",
@@ -6041,7 +6043,7 @@
     "longitude": 16.58985
    },
    "count": 90,
-   "fetchedAt": "2026-11-24T10:46:31Z",
+   "fetchedAt": "2026-12-24T08:51:09Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 3935,
@@ -6053,7 +6055,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "4d150087b2a5a0ab5697492bc4af91eb2c928e0189193b4c75315c3387f196b9"
+     "sha256": "5cc51cd06bdbbeed9ec38cf407ffdb0066eb0a66e3aff66f0680819fedf1c061"
     }
    },
    "id": "sala",
@@ -6565,23 +6567,23 @@
    },
    "builder": 2,
    "center": {
-    "latitude": 59.44264,
-    "longitude": 17.94772
+    "latitude": 59.44258,
+    "longitude": 17.94774
    },
-   "count": 148,
-   "fetchedAt": "2026-11-23T15:32:26Z",
+   "count": 149,
+   "fetchedAt": "2026-12-24T08:18:23Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 7888,
-     "sha256": "d7e979965d74d8766522df70cb477ed59403f857e98170e119a1dfa918e623f9"
+     "bytes": 7940,
+     "sha256": "c8b0b0134fb89eb12674c6cc9440f2154a2a8ed1759916c1808f3211ed7855e8"
     },
     "servicedagar.json.deflate": {
-     "bytes": 4568,
-     "sha256": "7608f28aad4e255e7abe94b584d3f9fa13bc89c247b24eb386fcd55f6cd994dd"
+     "bytes": 4601,
+     "sha256": "5c73a19a1b9c70e53390bf6f05a626fd5bc268b1a04cd29ec799141d881c5d82"
     },
     "snapshot-meta.json": {
      "bytes": 85,
-     "sha256": "3f0f5c19cd6ab30feedc7664518de0d4f08347a7026c78c52d29c9bc8b9c0dd3"
+     "sha256": "09981a2d66fd6930fd24bc0942a1ce53c6eaf4eaa73a5abcce7d0e634a2112e7"
     }
    },
    "id": "sollentuna",
@@ -6635,7 +6637,7 @@
     "longitude": 14.58825
    },
    "count": 39,
-   "fetchedAt": "2026-11-24T15:15:48Z",
+   "fetchedAt": "2026-12-24T11:34:35Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 2214,
@@ -6647,7 +6649,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "c88388a0d98613f784239e23f775485e7b964a4933ef828be5ce7671ca3e0635"
+     "sha256": "ad129ac2dc3f372affcd8366ca89ab76cacdf4103fe825457d61f46d9e5a5326"
     }
    },
    "id": "solvesborg",
@@ -6734,7 +6736,7 @@
     "longitude": 13.20193
    },
    "count": 18,
-   "fetchedAt": "2026-11-24T15:52:55Z",
+   "fetchedAt": "2026-12-24T11:59:47Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 1330,
@@ -6746,7 +6748,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "d68ac655ab2d5a035a221a5b9e1c33c5573ec88f57c662e50e732225a0469d35"
+     "sha256": "b7ea542bd74ad47cf5200c3f654761a52c5ece588e72ad97475986a9c6951737"
     }
    },
    "id": "staffanstorp",
@@ -7279,6 +7281,39 @@
    "id": "timra",
    "kommunkod": "2262",
    "name": "Timrå",
+   "source": "rdt"
+  },
+  "tingsryd": {
+   "bounds": {
+    "maxLatitude": 56.5415,
+    "maxLongitude": 15.0006,
+    "minLatitude": 56.4511,
+    "minLongitude": 14.6726
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 56.48613,
+    "longitude": 14.78863
+   },
+   "count": 23,
+   "fetchedAt": "2026-12-24T07:12:43Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 1393,
+     "sha256": "d64c0ffc57e374cf7cb8df659db1693757475335ff63ce41d021d2caeecb415c"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 40,
+     "sha256": "8615e8c3e6ecd42dbc5245526aba1ae04316c9a1b88b918c87f3bdffdbcb9221"
+    },
+    "snapshot-meta.json": {
+     "bytes": 82,
+     "sha256": "9c39ca926ba5bbf7040adbbd130fbb265b796300213bc45cb5e9b2b84c5ff50f"
+    }
+   },
+   "id": "tingsryd",
+   "kommunkod": "0763",
+   "name": "Tingsryd",
    "source": "rdt"
   },
   "tomelilla": {
@@ -8214,15 +8249,15 @@
    },
    "builder": 2,
    "center": {
-    "latitude": 57.76599,
-    "longitude": 16.62317
+    "latitude": 57.76625,
+    "longitude": 16.62275
    },
-   "count": 186,
-   "fetchedAt": "2026-11-24T11:26:59Z",
+   "count": 178,
+   "fetchedAt": "2026-12-24T09:18:03Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 7189,
-     "sha256": "e4a0a8bb46cb3c687b0fa4cf0f79c9d0f80b712e4f66e4bbda2476846d01adbb"
+     "bytes": 6992,
+     "sha256": "e9d986e8c331a08e23a0cc605fc601ae95c73aadbc8564440ed7291e0104b01a"
     },
     "servicedagar.json.deflate": {
      "bytes": 406,
@@ -8230,7 +8265,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 84,
-     "sha256": "ca8d9cf71cccc32fd5a34441984a3eb44e27fa9b3a360ccfb838e08fbbcd7be2"
+     "sha256": "c0cf0b8987afedff91f251d468078937884c95d78eab7d31bccefb9a3e03facb"
     }
    },
    "id": "vastervik",
@@ -8269,6 +8304,39 @@
    "id": "vaxholm",
    "kommunkod": "0187",
    "name": "Vaxholm",
+   "source": "rdt"
+  },
+  "vaxjo": {
+   "bounds": {
+    "maxLatitude": 57.1804,
+    "maxLongitude": 14.912,
+    "minLatitude": 56.8314,
+    "minLongitude": 14.5546
+   },
+   "builder": 2,
+   "center": {
+    "latitude": 56.88138,
+    "longitude": 14.80255
+   },
+   "count": 277,
+   "fetchedAt": "2026-12-24T07:19:20Z",
+   "files": {
+    "ptillaten.json.deflate": {
+     "bytes": 15269,
+     "sha256": "995fadcca9b5923826b1fc76a634a651915db1b63ba58ea79f7a05be4a28144b"
+    },
+    "servicedagar.json.deflate": {
+     "bytes": 208,
+     "sha256": "8d020eeb5fb687b4420015749f160833f80d7cefa074fa821ee400530f2269e4"
+    },
+    "snapshot-meta.json": {
+     "bytes": 83,
+     "sha256": "5bf2f2a59a3c3cddb8dd45a179e6bdcd6cf914d15967e883dfe3cfd58661381d"
+    }
+   },
+   "id": "vaxjo",
+   "kommunkod": "0780",
+   "name": "Växjö",
    "source": "rdt"
   },
   "vellinge": {
@@ -8383,7 +8451,7 @@
     "longitude": 15.8618
    },
    "count": 20,
-   "fetchedAt": "2026-11-24T11:59:28Z",
+   "fetchedAt": "2026-12-24T09:37:26Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 1345,
@@ -8395,7 +8463,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "a2010a25c5bd11caed346630624f7978aecb9f30580cde3e7ff3022745dd20b3"
+     "sha256": "95a192b5ead170865fa5722fdaebee4271ebffa04dbd52511b3508f21780a2eb"
     }
    },
    "id": "vimmerby",
