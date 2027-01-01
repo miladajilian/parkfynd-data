@@ -1,6 +1,6 @@
 {
  "attempted": {
-  "ale": "2026-11-30T13:15:53Z",
+  "ale": "2027-01-01T12:24:24Z",
   "alingsas": "2026-12-02T23:33:07Z",
   "almhult": "2026-12-22T07:59:03Z",
   "alvdalen": "2026-12-08T12:51:45Z",
@@ -28,7 +28,7 @@
   "bjurholm": "2026-12-10T20:01:22Z",
   "bjuv": "2026-12-26T08:53:52Z",
   "boden": "2026-12-13T18:49:43Z",
-  "bollebygd": "2026-11-30T14:18:17Z",
+  "bollebygd": "2027-01-01T13:17:54Z",
   "bollnas": "2026-12-08T16:39:54Z",
   "boras": "2026-12-03T00:03:44Z",
   "borgholm": "2026-12-24T12:11:02Z",
@@ -38,7 +38,7 @@
   "bracke": "2026-12-10T17:58:07Z",
   "bromolla": "2026-12-28T08:17:54Z",
   "burlov": "2026-12-26T07:21:44Z",
-  "dals-ed": "2026-11-30T11:57:40Z",
+  "dals-ed": "2027-01-01T11:14:42Z",
   "danderyd": "2026-12-14T16:12:35Z",
   "degerfors": "2026-12-05T09:14:34Z",
   "dorotea": "2026-12-13T14:34:27Z",
@@ -51,10 +51,10 @@
   "eslov": "2026-12-28T12:51:10Z",
   "essunga": "2026-12-20T10:02:44Z",
   "fagersta": "2026-12-06T12:48:15Z",
-  "falkenberg": "2026-11-30T09:38:36Z",
+  "falkenberg": "2027-01-01T09:01:45Z",
   "falkoping": "2026-12-04T02:42:01Z",
   "falun": "2026-12-08T13:14:35Z",
-  "fargelanda": "2026-11-30T13:10:09Z",
+  "fargelanda": "2027-01-01T12:19:28Z",
   "filipstad": "2026-12-04T06:41:54Z",
   "finspang": "2026-12-19T07:35:09Z",
   "flen": "2026-12-16T15:29:31Z",
@@ -81,7 +81,7 @@
   "haparanda": "2026-12-13T19:00:38Z",
   "harjedalen": "2026-12-10T19:09:29Z",
   "harnosand": "2026-12-10T15:35:33Z",
-  "harryda": "2026-11-30T11:23:19Z",
+  "harryda": "2027-01-01T10:37:37Z",
   "hassleholm": "2026-12-31T08:36:16Z",
   "hedemora": "2026-12-08T13:49:00Z",
   "helsingborg": "2026-12-30T07:45:31Z",
@@ -119,15 +119,15 @@
   "kristinehamn": "2026-12-04T06:20:47Z",
   "krokom": "2026-12-10T18:03:27Z",
   "kumla": "2026-12-05T13:58:55Z",
-  "kungalv": "2026-11-29T12:48:18Z",
-  "kungsbacka": "2026-11-30T10:42:55Z",
+  "kungalv": "2027-01-01T07:58:27Z",
+  "kungsbacka": "2027-01-01T09:58:17Z",
   "kungsor": "2026-12-06T10:31:36Z",
   "laholm": "2026-12-31T10:34:24Z",
   "landskrona": "2026-12-28T11:24:19Z",
   "laxa": "2026-12-22T08:20:43Z",
   "lekeberg": "2026-12-06T08:39:48Z",
   "leksand": "2026-12-08T12:31:55Z",
-  "lerum": "2026-11-30T13:30:53Z",
+  "lerum": "2027-01-01T12:37:30Z",
   "lessebo": "2026-12-22T07:32:44Z",
   "lidingo": "2026-12-16T12:11:01Z",
   "lidkoping": "2026-12-03T02:05:26Z",
@@ -142,7 +142,7 @@
   "lulea": "2026-12-14T15:26:07Z",
   "lund": "2026-12-28T09:49:52Z",
   "lycksele": "2026-12-13T15:46:52Z",
-  "lysekil": "2026-11-29T13:05:58Z",
+  "lysekil": "2027-01-01T08:17:50Z",
   "mala": "2026-12-13T14:16:59Z",
   "malung-salen": "2026-12-08T11:45:04Z",
   "mariestad": "2026-12-03T01:41:33Z",
@@ -156,7 +156,7 @@
   "morbylanga": "2026-12-22T09:47:25Z",
   "motala": "2026-12-19T11:12:53Z",
   "mullsjo": "2026-12-20T06:51:06Z",
-  "munkedal": "2026-11-30T12:44:02Z",
+  "munkedal": "2027-01-01T11:57:37Z",
   "munkfors": "2026-12-04T04:05:50Z",
   "nacka": "2026-12-14T17:24:17Z",
   "nassjo": "2026-12-20T09:08:53Z",
@@ -172,15 +172,15 @@
   "nykvarn": "2026-12-14T16:06:10Z",
   "nynashamn": "2026-12-16T13:13:47Z",
   "ockelbo": "2026-12-08T14:42:04Z",
-  "ockero": "2026-11-30T12:03:35Z",
+  "ockero": "2027-01-01T11:19:41Z",
   "odeshog": "2026-12-20T05:58:52Z",
   "olofstrom": "2026-12-24T10:29:06Z",
   "orebro": "2026-12-05T10:58:41Z",
   "orkelljunga": "2026-12-26T08:39:07Z",
   "ornskoldsvik": "2026-12-10T17:22:32Z",
   "orsa": "2026-12-08T12:46:23Z",
-  "orust": "2026-11-30T12:19:47Z",
-  "osby": "2026-11-30T14:06:03Z",
+  "orust": "2027-01-01T11:33:06Z",
+  "osby": "2027-01-01T13:06:12Z",
   "oskarshamn": "2026-12-24T09:05:42Z",
   "osteraker": "2026-12-04T02:21:01Z",
   "ostersund": "2026-12-10T19:15:37Z",
@@ -191,7 +191,7 @@
   "overtornea": "2026-12-13T17:26:43Z",
   "oxelosund": "2026-12-16T16:24:48Z",
   "pajala": "2026-12-13T17:35:33Z",
-  "partille": "2026-11-30T11:39:00Z",
+  "partille": "2027-01-01T10:54:11Z",
   "perstorp": "2026-12-28T08:31:47Z",
   "pitea": "2026-12-13T18:26:23Z",
   "ragunda": "2026-12-24T11:44:21Z",
@@ -221,7 +221,7 @@
   "solna": "2026-12-22T11:37:39Z",
   "solvesborg": "2026-12-24T11:34:35Z",
   "sorsele": "2026-12-13T14:28:54Z",
-  "sotenas": "2026-11-30T12:31:11Z",
+  "sotenas": "2027-01-01T11:44:14Z",
   "staffanstorp": "2026-12-24T11:59:47Z",
   "stenungsund": "2026-12-19T06:53:44Z",
   "storfors": "2026-12-04T03:48:18Z",
@@ -237,13 +237,13 @@
   "svedala": "2026-12-26T10:03:15Z",
   "svenljunga": "2026-12-31T11:40:14Z",
   "taby": "2026-12-13T19:28:17Z",
-  "tanum": "2026-11-30T12:50:08Z",
+  "tanum": "2027-01-01T12:02:38Z",
   "tibro": "2026-12-31T12:28:28Z",
   "tidaholm": "2026-12-04T02:04:48Z",
   "tierp": "2026-12-16T13:44:58Z",
   "timra": "2026-12-10T15:18:59Z",
   "tingsryd": "2026-12-24T07:12:43Z",
-  "tjorn": "2026-11-30T12:11:18Z",
+  "tjorn": "2027-01-01T11:25:40Z",
   "tomelilla": "2026-12-26T12:01:40Z",
   "toreboda": "2026-12-31T12:36:38Z",
   "torsas": "2026-12-22T09:41:24Z",
@@ -254,7 +254,7 @@
   "trollhattan": "2026-12-02T22:33:31Z",
   "trosa": "2026-12-19T06:39:46Z",
   "tyreso": "2026-12-10T20:27:55Z",
-  "uddevalla": "2026-11-29T13:22:35Z",
+  "uddevalla": "2027-01-01T08:34:48Z",
   "ulricehamn": "2026-12-03T01:02:28Z",
   "umea": "2026-12-13T14:58:50Z",
   "upplands-bro": "2026-12-13T16:23:37Z",
@@ -269,8 +269,8 @@
   "vannas": "2026-12-13T14:39:24Z",
   "vansbro": "2026-12-06T13:54:43Z",
   "vara": "2026-12-31T11:52:07Z",
-  "varberg": "2026-11-30T10:05:49Z",
-  "vargarda": "2026-11-30T13:55:46Z",
+  "varberg": "2027-01-01T09:24:09Z",
+  "vargarda": "2027-01-01T12:58:14Z",
   "varmdo": "2026-12-04T04:39:24Z",
   "varnamo": "2026-12-20T09:37:00Z",
   "vasteras": "2026-12-06T11:04:21Z",
@@ -286,7 +286,7 @@
   "ydre": "2026-12-19T06:49:22Z",
   "ystad": "2026-12-31T10:01:51Z"
  },
- "generatedAt": "2026-12-31T13:23:50Z",
+ "generatedAt": "2027-01-01T13:21:59Z",
  "municipalities": {
   "ale": {
    "bounds": {
@@ -301,7 +301,7 @@
     "longitude": 12.09774
    },
    "count": 26,
-   "fetchedAt": "2026-11-30T13:15:53Z",
+   "fetchedAt": "2027-01-01T12:24:24Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 1533,
@@ -313,7 +313,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "ecc83b6bfd0e07844450acb8f1523aa15b3f3f9995165390f3cd1f93e90bae24"
+     "sha256": "8d620e1e3fbe263a2c2812f5486f5d2307f208f9cabdda3e2b734d4fbfae2b01"
     }
    },
    "id": "ale",
@@ -994,7 +994,7 @@
     "longitude": 12.56945
    },
    "count": 14,
-   "fetchedAt": "2026-11-30T14:18:17Z",
+   "fetchedAt": "2027-01-01T13:17:54Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 913,
@@ -1006,7 +1006,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "f587c687732b789985d7e1355d688c210cc4e397f9a8d9794b79898a89496542"
+     "sha256": "43811d61360f30efca24d14afaea8261f58e2bdbd601f337099405b1fc13f2d9"
     }
    },
    "id": "bollebygd",
@@ -1621,7 +1621,7 @@
     "longitude": 12.48886
    },
    "count": 43,
-   "fetchedAt": "2026-11-30T09:38:36Z",
+   "fetchedAt": "2027-01-01T09:01:45Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 2351,
@@ -1633,7 +1633,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "00ae72d2831433515ccbf30472ed2818776de3b1a6d899e3bbcd7795545ff31d"
+     "sha256": "283995262560eda8283ec121d59c85c1d32ad01e87178401694064481c1f0380"
     }
    },
    "id": "falkenberg",
@@ -1720,7 +1720,7 @@
     "longitude": 11.99806
    },
    "count": 12,
-   "fetchedAt": "2026-11-30T13:10:09Z",
+   "fetchedAt": "2027-01-01T12:19:28Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 1235,
@@ -1732,7 +1732,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "e3b22055e50b8954fa468862007844d23d2c1427f9038ca0169e5497093f4b0f"
+     "sha256": "790474ddb09bc7edebb68007378acd7b15406adbfb0c70a11556e1a3eb5ab779"
     }
    },
    "id": "fargelanda",
@@ -2545,7 +2545,7 @@
     "longitude": 12.15075
    },
    "count": 5,
-   "fetchedAt": "2026-11-30T11:23:19Z",
+   "fetchedAt": "2027-01-01T10:37:37Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 647,
@@ -2557,7 +2557,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 81,
-     "sha256": "6442cc1988b107057dfc954121839428eab59a3019e1a92ea6568b99b27ea10c"
+     "sha256": "2d71dadb1f0592a0918afc8bcdb84321e858877679aa35705118893f6e1abb97"
     }
    },
    "id": "harryda",
@@ -3667,7 +3667,7 @@
     "longitude": 11.87862
    },
    "count": 10,
-   "fetchedAt": "2026-11-29T12:48:18Z",
+   "fetchedAt": "2027-01-01T07:58:27Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 798,
@@ -3679,7 +3679,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "7244e741a7569b1e87523af943943729191f9d769763719690e525e953727483"
+     "sha256": "2b101eac2d048d8bc22e7aa85cc836151182bf7486e14e9aff4c7b90c5015086"
     }
    },
    "id": "kungalv",
@@ -3700,11 +3700,11 @@
     "longitude": 12.01402
    },
    "count": 560,
-   "fetchedAt": "2026-11-30T10:42:55Z",
+   "fetchedAt": "2027-01-01T09:58:17Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 23280,
-     "sha256": "0b7d3829f005b098c14c7950a768a0ff64db61611bc194e86b452e9a603bbf9f"
+     "bytes": 23284,
+     "sha256": "2db870dced1a48c6defd42667aa10195945d5b44749891a934411d471224abbb"
     },
     "servicedagar.json.deflate": {
      "bytes": 40,
@@ -3712,7 +3712,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 83,
-     "sha256": "aeec029078679b3f597d48d9e8dcd13d2e6186b486240f790b4fcd881451946e"
+     "sha256": "fa32265eec8dddc171c8c324c6053a9be6c775620633e91fdb659d41255069b3"
     }
    },
    "id": "kungsbacka",
@@ -3927,15 +3927,15 @@
    },
    "builder": 2,
    "center": {
-    "latitude": 57.79449,
-    "longitude": 12.29406
+    "latitude": 57.79343,
+    "longitude": 12.29281
    },
-   "count": 110,
-   "fetchedAt": "2026-11-30T13:30:53Z",
+   "count": 117,
+   "fetchedAt": "2027-01-01T12:37:30Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 6284,
-     "sha256": "e0a8f202ca8cdc7cf5ecc718a9d57d0039133b636a26d70af029716460877c93"
+     "bytes": 6586,
+     "sha256": "e3fced5e454b35a6ca795282110ba85af656b2956c51989225458c674d8d822b"
     },
     "servicedagar.json.deflate": {
      "bytes": 1148,
@@ -3943,7 +3943,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 84,
-     "sha256": "331558a48107d4fac4411c07f3d0c0e375260c4da67e5df6c57e9c0bb81d3f2d"
+     "sha256": "8ead04089b18d27ba8bfe68a0500ab76d25018b6d108f4f6914184d4fd5cb389"
     }
    },
    "id": "lerum",
@@ -4426,7 +4426,7 @@
     "longitude": 11.43603
    },
    "count": 258,
-   "fetchedAt": "2026-11-29T13:05:58Z",
+   "fetchedAt": "2027-01-01T08:17:50Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 8787,
@@ -4438,7 +4438,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 83,
-     "sha256": "31929e157127bb1d0af5f84ef52d7bea838cf06af4f9ffb757d2dfc3b0ccb106"
+     "sha256": "b5fa5b9135cacbd01aef251b42f34329812be4f7b0a2519c7d105d6f6b5f6b2d"
     }
    },
    "id": "lysekil",
@@ -4492,7 +4492,7 @@
     "longitude": 12.99505
    },
    "count": 3404,
-   "fetchedAt": "2026-12-31T07:47:38Z",
+   "fetchedAt": "2027-01-01T07:58:06Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 96524,
@@ -4504,7 +4504,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 87,
-     "sha256": "818434fe45761fd555c613b9a3767abd93959232f6aa1a161e511e252b285418"
+     "sha256": "49c00ab897e29f8f144836ecbac02573ad249b2a3edfcfd813e43a66e7d0ee45"
     }
    },
    "id": "malmo",
@@ -5317,7 +5317,7 @@
     "longitude": 11.65863
    },
    "count": 15,
-   "fetchedAt": "2026-11-30T12:03:35Z",
+   "fetchedAt": "2027-01-01T11:19:41Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 1066,
@@ -5329,7 +5329,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "8df19b4acd69ca108d965cf993cfb4e124bd8efd18f68aaafe1ea1f722f807a5"
+     "sha256": "a46235bef78418e253d8328f985cdb33e14bf204ddfb0946ac04a0bfd53ff52b"
     }
    },
    "id": "ockero",
@@ -5544,15 +5544,15 @@
    },
    "builder": 2,
    "center": {
-    "latitude": 58.20716,
-    "longitude": 11.64832
+    "latitude": 58.20616,
+    "longitude": 11.6472
    },
-   "count": 23,
-   "fetchedAt": "2026-11-30T12:19:47Z",
+   "count": 22,
+   "fetchedAt": "2027-01-01T11:33:06Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 1629,
-     "sha256": "a287d4a8809015e419600e43c48bcd20d8b867c94fc97bb4adad8a3063f5fa8b"
+     "bytes": 1610,
+     "sha256": "b2cadb38ada62302820b0565491eff3487a01c37fad3d38c7e2a1b9f4087c8df"
     },
     "servicedagar.json.deflate": {
      "bytes": 40,
@@ -5560,7 +5560,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "105c52fd0de18ed72b8dedfcb81f3e9f1dca0c34265a030a512d239e1b90ad43"
+     "sha256": "8b5def57a6cdaaba3506594b9a45627a1aedf4b2483b9bb383ae3bed72903d21"
     }
    },
    "id": "orust",
@@ -5581,7 +5581,7 @@
     "longitude": 14.03239
    },
    "count": 64,
-   "fetchedAt": "2026-11-30T14:06:03Z",
+   "fetchedAt": "2027-01-01T13:06:12Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 2717,
@@ -5593,7 +5593,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "538b49aebd54aa1566bcaf95b59f50b4fa88c47dd003c2101e0bf5b3967f93e5"
+     "sha256": "cb19e53cd3d76ba74f8ea400e19410bf5b7b6a6e380f24fd7794780d1ac1f11e"
     }
    },
    "id": "osby",
@@ -5845,7 +5845,7 @@
     "longitude": 12.10836
    },
    "count": 121,
-   "fetchedAt": "2026-11-30T11:39:00Z",
+   "fetchedAt": "2027-01-01T10:54:11Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 6088,
@@ -5857,7 +5857,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 83,
-     "sha256": "479e98366d16840bfbb30b6b116f1dda8fb51d4fb39649d5f245d150f8a4de69"
+     "sha256": "b541def6cf3a4ea1c6f0e9f24682b074bae96016e9a675843f8c2dae8e7e0241"
     }
    },
    "id": "partille",
@@ -6703,7 +6703,7 @@
     "longitude": 11.27204
    },
    "count": 49,
-   "fetchedAt": "2026-11-30T12:31:11Z",
+   "fetchedAt": "2027-01-01T11:44:14Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 2641,
@@ -6715,7 +6715,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 83,
-     "sha256": "86886f76ae9f2f64090de657c4cdea163c61c444ee9e2b384ffd7ebfa56f8795"
+     "sha256": "dbbe9dce7dc12a19c11ca4c6a8745938c7e210fc29079186ec77291000f5d364"
     }
    },
    "id": "sotenas",
@@ -7164,7 +7164,7 @@
     "longitude": 11.28933
    },
    "count": 88,
-   "fetchedAt": "2026-11-30T12:50:08Z",
+   "fetchedAt": "2027-01-01T12:02:38Z",
    "files": {
     "ptillaten.json.deflate": {
      "bytes": 4979,
@@ -7176,7 +7176,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "67bfa60c8ac34c787cbe1efef52a4b3946d29f00dc054d46d30456c5aed3fb99"
+     "sha256": "4a139f84a25c5b00b46f5d5a2b64830e5664c139bca019bf70b674b61e30e940"
     }
    },
    "id": "tanum",
@@ -7659,19 +7659,19 @@
     "longitude": 11.93128
    },
    "count": 154,
-   "fetchedAt": "2026-11-29T13:22:35Z",
+   "fetchedAt": "2027-01-01T08:34:48Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 7270,
-     "sha256": "588fb92da3c0a0240781af70b4c54287ece6278d6a112b60d889c9386a0d3069"
+     "bytes": 7265,
+     "sha256": "a04dd0a9ff5183426528c1f6912219cd7c2af0fa0038bd8e641fb533adc8baf2"
     },
     "servicedagar.json.deflate": {
-     "bytes": 621,
-     "sha256": "639b899a69c075d3b5eca6d2f86095f62a001cd02e014ef3c57a652ca8aacb36"
+     "bytes": 578,
+     "sha256": "e602f60fbbe14353d5513f0c17235430666155b37f73aac2867c401572361971"
     },
     "snapshot-meta.json": {
      "bytes": 84,
-     "sha256": "d4232ad8cf8e3741412724217828115104dc6237b62c8bd2bb8d580074db8257"
+     "sha256": "f3c2ad7bac3c31f2366c1666a9dabd4fcd571585995ab979ae2339eccd986275"
     }
    },
    "id": "uddevalla",
@@ -8117,15 +8117,15 @@
    },
    "builder": 2,
    "center": {
-    "latitude": 57.11674,
-    "longitude": 12.24789
+    "latitude": 57.11642,
+    "longitude": 12.24795
    },
-   "count": 70,
-   "fetchedAt": "2026-11-30T10:05:49Z",
+   "count": 69,
+   "fetchedAt": "2027-01-01T09:24:09Z",
    "files": {
     "ptillaten.json.deflate": {
-     "bytes": 3961,
-     "sha256": "6f1a4d3b8c9715570c6d5c3ff3727c738148ab8b5f3da55f0b13bb297a21f136"
+     "bytes": 3987,
+     "sha256": "944659bf1af93e7d78faea4ab884c5abdf7600ff38338bc970827c7571908188"
     },
     "servicedagar.json.deflate": {
      "bytes": 40,
@@ -8133,7 +8133,7 @@
     },
     "snapshot-meta.json": {
      "bytes": 82,
-     "sha256": "b7fab8427d6d36281d044f2757d0de80a7ff462eaebca8ce8fac6ab8292ba968"
+     "sha256": "e2d17743414d03cf98ce01b9931afb4823feb2e148dc46a02b4102562559bdea"
     }
    },
    "id": "varberg",
